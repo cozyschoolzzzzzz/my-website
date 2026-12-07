@@ -1,0 +1,83 @@
+/* 全站以纯白为底色，首页用居中的大字作为主视觉。 */
+:root {
+  --site-ink: #1f2328;
+  --site-muted: #6b7280;
+  --site-line: #ececec;
+}
+
+body,
+.md-container,
+.md-main,
+.md-content,
+.md-sidebar {
+  background-color: #ffffff;
+}
+
+.md-header {
+  background-color: #ffffff;
+  color: var(--site-ink);
+  box-shadow: none;
+  border-bottom: 1px solid var(--site-line);
+}
+
+.md-tabs {
+  background-color: #ffffff;
+  color: var(--site-ink);
+  border-bottom: 1px solid var(--site-line);
+}
+
+.md-header__title,
+.md-header__button,
+.md-tabs__link {
+  color: var(--site-ink);
+}
+
+.md-tabs__link--active {
+  color: var(--site-ink);
+  font-weight: 600;
+}
+
+.md-nav__link--active {
+  color: var(--site-ink);
+  font-weight: 600;
+}
+
+.md-typeset a {
+  color: var(--site-ink);
+  text-decoration-color: #b8bcc4;
+}
+
+.md-typeset a:hover {
+  color: #000000;
+}
+
+.hero {
+  min-height: calc(100vh - 8.2rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  color: var(--site-ink);
+  font-size: clamp(4.5rem, 15vw, 10rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.hero-subtitle {
+  margin-top: 1.2rem;
+  color: var(--site-muted);
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  letter-spacing: 0.02em;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .hero {
+    min-height: calc(100vh - 7rem);
+  }
+}
