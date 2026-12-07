@@ -1,0 +1,7 @@
+# 自动生成的网站文件
+site/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
